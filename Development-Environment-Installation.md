@@ -22,27 +22,47 @@ The project uses Unity 3D Game Engine to develop a Google Daydream VR app for An
   $ adb
   ```
 
-2. Set up the [Controller Emulator phone](https://developers.google.com/vr/daydream/controller-emulator). A phone is needed to use the remote in the Unity editor.
+3. Set up the [Controller Emulator phone](https://developers.google.com/vr/daydream/controller-emulator). A phone is needed to use the remote in the Unity editor.
 
-  2.1. Install the Controller Emulator on your controller phone, available from the Android SDK repo on [GitHub](https://github.com/googlevr/gvr-android-sdk/blob/master/apks/controller_emulator.apk?raw=true).
+  3.1. Install the Controller Emulator on your controller phone, available from the Android SDK repo on [GitHub](https://github.com/googlevr/gvr-android-sdk/blob/master/apks/controller_emulator.apk?raw=true).
 
-  2.2. Enable **USB Debugging** in the phone.
+  3.2. Enable **USB Debugging** in the phone.
 
-  2.3. Connect the phone via USB to the computer and run `adb devices` from a terminal to check the computer sees the phone.
+  3.3. Connect the phone via USB to the computer and run the following command from a terminal to check the computer sees the phone:
 
-3. Download the [Google VR SDK for Unity](https://developers.google.com/vr/unity/download), and take note of its path. This includes the SDK and demo files.
+  ```bash
+  $ adb devices
+  ```
 
-4. Install Unity.
+4. Download the [Google VR SDK for Unity](https://developers.google.com/vr/unity/download), and take note of its path. This includes the SDK and demo files.
 
-  4.1. Download the [Unity Daydream technical preview](https://unity3d.com/partners/google/daydream).
+5. Install Unity.
 
-  4.2 Install it and make sure that the **Android Build Support** component is selected during installation (it should be selected by default).
+  5.1. Download the [Unity Daydream technical preview](https://unity3d.com/partners/google/daydream).
 
-5. Configure Unity.
+  5.2 Install it and make sure that the **Android Build Support** component is selected during installation (it should be selected by default).
 
-  5.1. Create a new 3D Unity project.
+6. Configure Unity.
 
-  5.2. Add the Android SDK, NDK and X paths to Unity.
+  6.1. Create a new 3D Unity project.
+
+  6.2. Go to **Edit** > **Preferences...** > **External Tools**, and add the Android SDK, NDK and Java JDK paths to Unity (you might need to download the NDK through Unity for Unity to detect it).
+
+  6.3. Import the Google VR Unity package by going to **Assets** > **Import Package** > **Custom Package**.
+
+  6.4. Select the `GoogleVRForUnity.unitypackage` file you downloaded and click **Open**.
+
+  6.5. Make sure all the boxes are checked in the **Importing Package** dialog and click **Import**. Accept any API upgrades if prompted.
+
+  6.6. Go to **Edit** > **Project Settings** > **Player** in the **Inspector**.
+
+  6.7. In the **Inspector**, go to **Settings for Android** > **Other Settings** > **Rendering**.
+
+  6.8. Enable **Virtual Reality Supported**, and add **Daydream** to the top on the **Virtual Reality SDKs** list.
+
+7. Run a demo app.
+
+  7.1. In the editor's project pane, navigate to the **Assets** > **Google VR** > **DemoScenes** folder. Open both demo folders, then open the enclosed scenes to test them out. 
 
 ## Resources
 
