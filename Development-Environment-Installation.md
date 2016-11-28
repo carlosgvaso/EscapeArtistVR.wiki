@@ -16,7 +16,7 @@ The project uses Unity 3D Game Engine to develop a Google Daydream VR app for An
 
   2.3. Run the SDK Manager, and add at least one Android platform with API level equal to or higher than 24 (Platform 7.0 or greater is required for Daydream apps), the Platform Tools, and the USB drivers if you’re using Windows.
 
-  2.4. Add the SDK to the system's PATH variable. Now, you should be able to run ADB from a terminal, i.e.:
+  2.4. Add the SDK to the system's PATH variable (in [Windows](http://www.howtodroid.com/2014/02/how-to-add-adb-command-prompt-windows.html)). Now, you should be able to run ADB from a terminal, i.e.:
 
   ```bash
   $ adb
@@ -48,17 +48,19 @@ The project uses Unity 3D Game Engine to develop a Google Daydream VR app for An
 
   6.2. Go to **Edit** > **Preferences...** > **External Tools**, and add the Android SDK, NDK and Java JDK paths to Unity (you might need to download the NDK through Unity for Unity to detect it).
 
-  6.3. Import the Google VR Unity package by going to **Assets** > **Import Package** > **Custom Package**.
+  6.3. Go to **File** > **Build Settings...**, select the **Android** platform and click **Switch Platform**.
 
-  6.4. Select the `GoogleVRForUnity.unitypackage` file you downloaded and click **Open**.
+  6.4. Import the Google VR Unity package by going to **Assets** > **Import Package** > **Custom Package**.
 
-  6.5. Make sure all the boxes are checked in the **Importing Package** dialog and click **Import**. Accept any API upgrades if prompted.
+  6.5. Select the `GoogleVRForUnity.unitypackage` file you downloaded and click **Open**.
 
-  6.6. Go to **Edit** > **Project Settings** > **Player** in the **Inspector**.
+  6.6. Make sure all the boxes are checked in the **Importing Package** dialog and click **Import**. Accept any API upgrades if prompted.
 
-  6.7. In the **Inspector**, go to **Settings for Android** > **Other Settings** > **Rendering**.
+  6.7. Go to **Edit** > **Project Settings** > **Player** in the **Inspector**.
 
-  6.8. Enable **Virtual Reality Supported**, and add **Daydream** to the top on the **Virtual Reality SDKs** list.
+  6.8. In the **Inspector**, go to **Settings for Android** > **Other Settings** > **Rendering**.
+
+  6.9. Enable **Virtual Reality Supported**, and add **Daydream** to the top on the **Virtual Reality SDKs** list.
 
 7. Run a demo app.
 
